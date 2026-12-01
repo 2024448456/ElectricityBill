@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Electricity Bill Estimator</string>
+    <string name="history_title">Bill History</string>
+    <string name="detail_title">Bill Details</string>
+    <string name="about_title">About</string>
+    <string name="how_to">How to use:\n1. Select the month.\n2. Enter units used (1 - 1000 kWh).\n3. Set the rebate (0% - 5%) with the slider.\n4. Tap CALCULATE to see the total charges and final cost. The result is saved automatically.\n5. Tap VIEW HISTORY to see saved bills. Tap a bill to view details, edit or delete it.</string>
+    <string-array name="months">
+        <item>January</item><item>February</item><item>March</item><item>April</item>
+        <item>May</item><item>June</item><item>July</item><item>August</item>
+        <item>September</item><item>October</item><item>November</item><item>December</item>
+    </string-array>
+</resources>
